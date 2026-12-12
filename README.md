@@ -78,10 +78,10 @@ Everything profiled for Wageningen University & Research is published on APIs.io
 - [Wageningen University & Research Altitude API](https://apis.io/apis/wageningen-university-research/wageningen-university-research-altitude-api/) — The Altitude API from AgroDataCube v2, operated by Wageningen Environmental Research — 1 operation for altitude zonal statistics.
 - [Wageningen University & Research KPI API](https://apis.io/apis/wageningen-university-research/wageningen-university-research-kpi-api/) — The KPI API from AgroDataCube v2, operated by Wageningen Environmental Research — 2 operations for crop-rotation and greenness indicators.
 - [Wageningen University & Research Raster API](https://apis.io/apis/wageningen-university-research/wageningen-university-research-raster-api/) — The Raster API from AgroDataCube v2, operated by Wageningen Environmental Research — 4 operations returning GeoTIFF altitude and NDVI imagery.
-- [Wageningen University & Research Retrieve API](https://apis.io/apis/wageningen-university-research/wageningen-university-research-retrieve-api/) — The Retrieve API from AgroDataCube v2, operated by Wageningen Environmental Research — 18 operations over fields, crops, soils, meteo data and code lists.
-- [Wageningen University & Research Return API](https://apis.io/apis/wageningen-university-research/wageningen-university-research-return-api/) — The Return API from AgroDataCube v2, operated by Wageningen Environmental Research — 9 operations returning meteo stations, regions, soil types and source…
 - [WUR Research Portal (Elsevier Pure tenancy)](https://apis.io/apis/wageningen-university-research/wageningen-research-portal-pure/) — Institutional research portal and CRIS for WUR publications, projects, datasets and researcher profiles, running on Elsevier Pure. Listed as a tenant…
 - [Wageningen University & Research OAI PMH API](https://apis.io/apis/wageningen-university-research/wageningen-university-research-oai-pmh-api/) — The six OAI-PMH 2.0 verbs, all served from the single /oai route.
+- [Wageningen University & Research Retrieve API](https://apis.io/apis/wageningen-university-research/wageningen-university-research-retrieve-api/) — The Retrieve API from Wageningen University & Research, for retrieve.
+- [Wageningen University & Research Return API](https://apis.io/apis/wageningen-university-research/wageningen-university-research-return-api/) — The Return API from Wageningen University & Research, for return.
 
 ### Published properties
 
@@ -91,7 +91,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Wageningen University Research Agentic Access](https://apis.io/agentic-access/wageningen-university-research/wageningen-university-research-agentic-access/)
+- [Wageningen University & Research Agentic Access](https://apis.io/agentic-access/wageningen-university-research/wageningen-university-research-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -103,7 +103,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Wageningen University Research Field Structure](https://apis.io/json-structure/wageningen-university-research/wageningen-university-research-field-structure/)
+- [Wageningen University & Research Field Structure](https://apis.io/json-structure/wageningen-university-research/wageningen-university-research-field-structure/)
 
 #### JSON-LD (1)
 
@@ -121,8 +121,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Wageningen University Research Cropcodes Example](https://apis.io/examples/wageningen-university-research/wageningen-university-research-cropcodes-example/)
-- [Wageningen University Research Fields Example](https://apis.io/examples/wageningen-university-research/wageningen-university-research-fields-example/)
+- [Wageningen University & Research Cropcodes Example](https://apis.io/examples/wageningen-university-research/wageningen-university-research-cropcodes-example/)
+- [Wageningen University & Research Fields Example](https://apis.io/examples/wageningen-university-research/wageningen-university-research-fields-example/)
 
 #### Collections (5)
 
@@ -145,27 +145,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Wageningen University Research Authentication](https://apis.io/security/wageningen-university-research/wageningen-university-research-authentication/)
-- [Wageningen University Research Domain Security](https://apis.io/security/wageningen-university-research/wageningen-university-research-domain-security/)
-- [Wageningen University Research Vulnerability Disclosure](https://apis.io/security/wageningen-university-research/wageningen-university-research-vulnerability-disclosure/)
+- [Wageningen University & Research Authentication](https://apis.io/security/wageningen-university-research/wageningen-university-research-authentication/)
+- [Wageningen University & Research Domain Security](https://apis.io/security/wageningen-university-research/wageningen-university-research-domain-security/)
+- [Wageningen University & Research Vulnerability Disclosure](https://apis.io/security/wageningen-university-research/wageningen-university-research-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Wageningen University Research Plans Pricing](https://apis.io/plans/wageningen-university-research/wageningen-university-research-plans-pricing/)
+- [Wageningen University & Research Plans Pricing](https://apis.io/plans/wageningen-university-research/wageningen-university-research-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Wageningen University Research Rate Limits](https://apis.io/rate-limits/wageningen-university-research/wageningen-university-research-rate-limits/)
+- [Wageningen University & Research Rate Limits](https://apis.io/rate-limits/wageningen-university-research/wageningen-university-research-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Wageningen University Research Finops](https://apis.io/finops/wageningen-university-research/wageningen-university-research-finops/)
+- [Wageningen University & Research Finops](https://apis.io/finops/wageningen-university-research/wageningen-university-research-finops/)
 
 ## Where to find this API
 
@@ -173,23 +173,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.wur.nl/)
 - [API reference](https://documenter.getpostman.com/view/3284162/TVeqd7aa)
+- [Sign up](https://www.wur.nl/en/news-insights/activities-at-wur/register-dies-natalis)
+- [Support](https://support.wur.nl/esc)
+- [Security](https://www.wur.nl/sites/default/files/2025-11/2021-WUR-Information-Security-policy.pdf)
 - [Terms of service](https://euw-apim-fism-001-p.developer.azure-api.net/terms-of-use)
 - [Privacy policy](https://www.wur.nl/en/about-wur/organisation-profile/privacy-cookie-statement-wur)
 
 ## API Evangelist rating
 
-**Kin Score 46.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 61.3 |
+| Contract quality | 70.8 |
 | Contract governance | 28.0 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 39.5 |
+| Access clarity | 44.7 |
 
-**Agent readiness 25.9** — agent-aware
+**Agent readiness 25.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -214,6 +217,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 38.2** — Education & Research
 
