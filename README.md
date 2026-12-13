@@ -93,10 +93,11 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Wageningen University & Research Agentic Access](https://apis.io/agentic-access/wageningen-university-research/wageningen-university-research-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (2)
 
 The data models the API reads and writes.
 
+- [FeatureCollection](https://apis.io/schemas/wageningen-university-research/wageningen-university-research-feature-collection/)
 - [AgroDataCube Field FeatureCollection](https://apis.io/schemas/wageningen-university-research/wageningen-university-research-field/)
 
 #### JSON Structure (1)
